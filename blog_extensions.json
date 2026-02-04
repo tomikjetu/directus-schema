@@ -1,241 +1,152 @@
 {
-    "collections": [
-        {
-            "collection": "directus_extensions",
-            "meta": {
-                "collection": "directus_extensions",
-                "hidden": false,
-                "singleton": false,
-                "icon": null,
-                "note": "$t:directus_collection.directus_extensions",
-                "translations": null,
-                "display_template": null,
-                "accountability": "all",
-                "system": true
-            },
-            "schema": {}
-        }
-    ],
-    "fields": [
-        {
-            "collection": "directus_extensions",
-            "field": "id",
-            "type": "uuid",
-            "schema": {
-                "name": "id",
-                "table": "directus_extensions",
-                "data_type": "char",
-                "default_value": null,
-                "max_length": 36,
-                "numeric_precision": null,
-                "numeric_scale": null,
-                "is_generated": false,
-                "generation_expression": null,
-                "is_nullable": false,
-                "is_unique": true,
-                "is_indexed": false,
-                "is_primary_key": true,
-                "has_auto_increment": false,
-                "foreign_key_column": null,
-                "foreign_key_table": null
-            },
-            "meta": {
-                "system": true,
-                "collection": "directus_extensions",
-                "field": "id",
-                "special": [
-                    "uuid"
-                ],
-                "interface": null,
-                "options": null,
-                "display": null,
-                "display_options": null,
-                "readonly": false,
-                "hidden": false,
-                "sort": 1,
-                "width": "full",
-                "group": null,
-                "translations": null,
-                "note": null,
-                "conditions": null,
-                "required": false,
-                "searchable": true
-            }
-        },
-        {
-            "collection": "directus_extensions",
-            "field": "folder",
-            "type": "string",
-            "schema": {
-                "name": "folder",
-                "table": "directus_extensions",
-                "data_type": "varchar",
-                "default_value": null,
-                "max_length": 255,
-                "numeric_precision": null,
-                "numeric_scale": null,
-                "is_generated": false,
-                "generation_expression": null,
-                "is_nullable": false,
-                "is_unique": false,
-                "is_indexed": false,
-                "is_primary_key": false,
-                "has_auto_increment": false,
-                "foreign_key_column": null,
-                "foreign_key_table": null
-            },
-            "meta": {
-                "system": true,
-                "collection": "directus_extensions",
-                "field": "folder",
-                "special": null,
-                "interface": null,
-                "options": null,
-                "display": null,
-                "display_options": null,
-                "readonly": false,
-                "hidden": false,
-                "sort": 2,
-                "width": "full",
-                "group": null,
-                "translations": null,
-                "note": null,
-                "conditions": null,
-                "required": false,
-                "searchable": true
-            }
-        },
-        {
-            "collection": "directus_extensions",
-            "field": "source",
-            "type": "string",
-            "schema": {
-                "name": "source",
-                "table": "directus_extensions",
-                "data_type": "varchar",
-                "default_value": null,
-                "max_length": 255,
-                "numeric_precision": null,
-                "numeric_scale": null,
-                "is_generated": false,
-                "generation_expression": null,
-                "is_nullable": false,
-                "is_unique": false,
-                "is_indexed": false,
-                "is_primary_key": false,
-                "has_auto_increment": false,
-                "foreign_key_column": null,
-                "foreign_key_table": null
-            },
-            "meta": {
-                "system": true,
-                "collection": "directus_extensions",
-                "field": "source",
-                "special": null,
-                "interface": null,
-                "options": null,
-                "display": null,
-                "display_options": null,
-                "readonly": false,
-                "hidden": false,
-                "sort": 3,
-                "width": "full",
-                "group": null,
-                "translations": null,
-                "note": null,
-                "conditions": null,
-                "required": false,
-                "searchable": true
-            }
-        },
-        {
-            "collection": "directus_extensions",
-            "field": "bundle",
-            "type": "string",
-            "schema": {
-                "name": "bundle",
-                "table": "directus_extensions",
-                "data_type": "char",
-                "default_value": null,
-                "max_length": 36,
-                "numeric_precision": null,
-                "numeric_scale": null,
-                "is_generated": false,
-                "generation_expression": null,
-                "is_nullable": true,
-                "is_unique": false,
-                "is_indexed": false,
-                "is_primary_key": false,
-                "has_auto_increment": false,
-                "foreign_key_column": null,
-                "foreign_key_table": null
-            },
-            "meta": {
-                "system": true,
-                "collection": "directus_extensions",
-                "field": "bundle",
-                "special": null,
-                "interface": null,
-                "options": null,
-                "display": null,
-                "display_options": null,
-                "readonly": false,
-                "hidden": false,
-                "sort": 4,
-                "width": "full",
-                "group": null,
-                "translations": null,
-                "note": null,
-                "conditions": null,
-                "required": false,
-                "searchable": true
-            }
-        },
-        {
-            "collection": "directus_extensions",
-            "field": "enabled",
-            "type": "boolean",
-            "schema": {
-                "name": "enabled",
-                "table": "directus_extensions",
-                "data_type": "boolean",
-                "default_value": true,
-                "max_length": null,
-                "numeric_precision": null,
-                "numeric_scale": null,
-                "is_generated": false,
-                "generation_expression": null,
-                "is_nullable": false,
-                "is_unique": false,
-                "is_indexed": false,
-                "is_primary_key": false,
-                "has_auto_increment": false,
-                "foreign_key_column": null,
-                "foreign_key_table": null
-            },
-            "meta": {
-                "system": true,
-                "collection": "directus_extensions",
-                "field": "enabled",
-                "special": [
-                    "cast-boolean"
-                ],
-                "interface": null,
-                "options": null,
-                "display": null,
-                "display_options": null,
-                "readonly": false,
-                "hidden": false,
-                "sort": 5,
-                "width": "full",
-                "group": null,
-                "translations": null,
-                "note": null,
-                "conditions": null,
-                "required": false,
-                "searchable": true
-            }
-        }
-    ],
-    "relations": []
+  "data": [
+    {
+      "id": "63b8592a-8044-4cf4-93c2-8fed26ba1fce",
+      "bundle": null,
+      "meta": {
+        "enabled": true,
+        "id": "63b8592a-8044-4cf4-93c2-8fed26ba1fce",
+        "folder": "37af1194-21a8-40d9-9eb8-ec613c2776d0",
+        "source": "registry",
+        "bundle": null
+      },
+      "schema": {
+        "path": "/directus/extensions/.registry/37af1194-21a8-40d9-9eb8-ec613c2776d0",
+        "name": "@timio23/directus-group-tabs",
+        "version": "3.0.0",
+        "type": "interface",
+        "entrypoint": "dist/index.js",
+        "host": "^11.1.2",
+        "local": true
+      }
+    },
+    {
+      "id": "6d5e25af-4c3e-4c81-8a42-d7b6f66c9703",
+      "bundle": null,
+      "meta": {
+        "enabled": true,
+        "id": "6d5e25af-4c3e-4c81-8a42-d7b6f66c9703",
+        "folder": "056a27cf-3806-4bc6-b4bb-f7362851634d",
+        "source": "registry",
+        "bundle": null
+      },
+      "schema": {
+        "path": "/directus/extensions/.registry/056a27cf-3806-4bc6-b4bb-f7362851634d",
+        "name": "@directus-labs/seo-plugin",
+        "version": "1.1.0",
+        "type": "bundle",
+        "entrypoint": { "app": "dist/app.js", "api": "dist/api.js" },
+        "entries": [
+          { "name": "seo-interface", "type": "interface" },
+          { "name": "seo-display", "type": "display" }
+        ],
+        "host": "^10.10.0",
+        "local": true
+      }
+    },
+    {
+      "id": "798d634f-b2a0-4857-8965-0f7b78e326c4",
+      "bundle": null,
+      "meta": {
+        "enabled": true,
+        "id": "798d634f-b2a0-4857-8965-0f7b78e326c4",
+        "folder": "c8554db6-c93c-4d19-994d-3701f0800898",
+        "source": "registry",
+        "bundle": null
+      },
+      "schema": {
+        "path": "/directus/extensions/.registry/c8554db6-c93c-4d19-994d-3701f0800898",
+        "name": "directus-module-export",
+        "version": "2.1.0",
+        "type": "module",
+        "entrypoint": "dist/index.js",
+        "host": ">=11.0.0 <16.0.0",
+        "local": true
+      }
+    },
+    {
+      "id": "8a827d6a-f820-4814-8803-9bcf398282d4",
+      "bundle": null,
+      "meta": {
+        "enabled": true,
+        "id": "8a827d6a-f820-4814-8803-9bcf398282d4",
+        "folder": "9bde3cf6-c3bd-4bbf-befe-e65294d4b632",
+        "source": "registry",
+        "bundle": null
+      },
+      "schema": {
+        "path": "/directus/extensions/.registry/9bde3cf6-c3bd-4bbf-befe-e65294d4b632",
+        "name": "directus-extension-wpslug-interface",
+        "version": "1.1.0",
+        "type": "interface",
+        "entrypoint": "dist/index.js",
+        "host": "^v9.9.0",
+        "local": true
+      }
+    },
+    {
+      "id": "c53d1496-ab3b-4a23-9b0c-9fb8ce85800f",
+      "bundle": null,
+      "meta": {
+        "enabled": true,
+        "id": "c53d1496-ab3b-4a23-9b0c-9fb8ce85800f",
+        "folder": "b5913ec2-e23c-47d7-ba58-d359334d75f4",
+        "source": "registry",
+        "bundle": null
+      },
+      "schema": {
+        "path": "/directus/extensions/.registry/b5913ec2-e23c-47d7-ba58-d359334d75f4",
+        "name": "@directus-labs/command-palette-module",
+        "version": "1.1.0",
+        "type": "module",
+        "entrypoint": "dist/index.js",
+        "host": "^11.0.0",
+        "local": true
+      }
+    },
+    {
+      "id": "f1be1611-88f4-4413-b9dd-19c37fed45a9",
+      "bundle": null,
+      "meta": {
+        "enabled": true,
+        "id": "f1be1611-88f4-4413-b9dd-19c37fed45a9",
+        "folder": "d2ec4289-5dff-4017-9d48-c915c7184df4",
+        "source": "registry",
+        "bundle": null
+      },
+      "schema": {
+        "path": "/directus/extensions/.registry/d2ec4289-5dff-4017-9d48-c915c7184df4",
+        "name": "directus-extension-schema-management-module",
+        "version": "2.0.1",
+        "type": "module",
+        "entrypoint": "dist/index.js",
+        "host": "^11.0.0",
+        "local": true
+      }
+    },
+    {
+      "id": "6da1409d-fe7e-486e-81bf-8f2df44f503d",
+      "bundle": "6d5e25af-4c3e-4c81-8a42-d7b6f66c9703",
+      "meta": {
+        "enabled": true,
+        "id": "6da1409d-fe7e-486e-81bf-8f2df44f503d",
+        "folder": "seo-interface",
+        "source": "registry",
+        "bundle": "6d5e25af-4c3e-4c81-8a42-d7b6f66c9703"
+      },
+      "schema": { "name": "seo-interface", "type": "interface" }
+    },
+    {
+      "id": "80fb4991-1701-4b17-9894-8d316c1f626d",
+      "bundle": "6d5e25af-4c3e-4c81-8a42-d7b6f66c9703",
+      "meta": {
+        "enabled": true,
+        "id": "80fb4991-1701-4b17-9894-8d316c1f626d",
+        "folder": "seo-display",
+        "source": "registry",
+        "bundle": "6d5e25af-4c3e-4c81-8a42-d7b6f66c9703"
+      },
+      "schema": { "name": "seo-display", "type": "display" }
+    }
+  ]
 }
