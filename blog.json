@@ -1,0 +1,3170 @@
+{
+    "collections": [
+        {
+            "collection": "Articles",
+            "meta": {
+                "collection": "Articles",
+                "icon": "book",
+                "note": null,
+                "display_template": null,
+                "hidden": false,
+                "singleton": false,
+                "translations": [
+                    {
+                        "language": "sk-SK",
+                        "translation": "Blog"
+                    }
+                ],
+                "archive_field": null,
+                "archive_app_filter": true,
+                "archive_value": null,
+                "unarchive_value": null,
+                "sort_field": null,
+                "accountability": "all",
+                "color": "#3399FF",
+                "item_duplication_fields": null,
+                "sort": 1,
+                "group": null,
+                "collapse": "open",
+                "preview_url": null,
+                "versioning": false
+            },
+            "schema": null
+        },
+        {
+            "collection": "article_categories",
+            "meta": {
+                "collection": "article_categories",
+                "icon": "import_export",
+                "note": null,
+                "display_template": null,
+                "hidden": true,
+                "singleton": false,
+                "translations": null,
+                "archive_field": null,
+                "archive_app_filter": true,
+                "archive_value": null,
+                "unarchive_value": null,
+                "sort_field": null,
+                "accountability": "all",
+                "color": null,
+                "item_duplication_fields": null,
+                "sort": 1,
+                "group": "Articles",
+                "collapse": "open",
+                "preview_url": null,
+                "versioning": false
+            },
+            "schema": {}
+        },
+        {
+            "collection": "newsletter",
+            "meta": {
+                "collection": "newsletter",
+                "icon": "newspaper",
+                "note": null,
+                "display_template": null,
+                "hidden": false,
+                "singleton": false,
+                "translations": [
+                    {
+                        "language": "sk-SK",
+                        "translation": "Odbery Noviniek",
+                        "singular": "odber",
+                        "plural": "odbery"
+                    }
+                ],
+                "archive_field": "status",
+                "archive_app_filter": true,
+                "archive_value": "archived",
+                "unarchive_value": "draft",
+                "sort_field": null,
+                "accountability": "all",
+                "color": null,
+                "item_duplication_fields": null,
+                "sort": 1,
+                "group": "CRM",
+                "collapse": "open",
+                "preview_url": null,
+                "versioning": false
+            },
+            "schema": {}
+        },
+        {
+            "collection": "CRM",
+            "meta": {
+                "collection": "CRM",
+                "icon": "frame_person",
+                "note": null,
+                "display_template": null,
+                "hidden": false,
+                "singleton": false,
+                "translations": [
+                    {
+                        "language": "sk-SK",
+                        "translation": "Riadenie Zákazníkov"
+                    }
+                ],
+                "archive_field": null,
+                "archive_app_filter": true,
+                "archive_value": null,
+                "unarchive_value": null,
+                "sort_field": null,
+                "accountability": "all",
+                "color": "#3399FF",
+                "item_duplication_fields": null,
+                "sort": 2,
+                "group": null,
+                "collapse": "open",
+                "preview_url": null,
+                "versioning": false
+            },
+            "schema": null
+        },
+        {
+            "collection": "author_translations",
+            "meta": {
+                "collection": "author_translations",
+                "icon": "import_export",
+                "note": null,
+                "display_template": null,
+                "hidden": true,
+                "singleton": false,
+                "translations": null,
+                "archive_field": null,
+                "archive_app_filter": true,
+                "archive_value": null,
+                "unarchive_value": null,
+                "sort_field": null,
+                "accountability": "all",
+                "color": null,
+                "item_duplication_fields": null,
+                "sort": 2,
+                "group": "Articles",
+                "collapse": "open",
+                "preview_url": null,
+                "versioning": false
+            },
+            "schema": {}
+        },
+        {
+            "collection": "form",
+            "meta": {
+                "collection": "form",
+                "icon": "format_align_left",
+                "note": null,
+                "display_template": null,
+                "hidden": false,
+                "singleton": false,
+                "translations": [
+                    {
+                        "language": "sk-SK",
+                        "translation": "Vyplnenie Formuláru",
+                        "singular": "vyplnenie",
+                        "plural": "vyplnení"
+                    }
+                ],
+                "archive_field": null,
+                "archive_app_filter": true,
+                "archive_value": null,
+                "unarchive_value": null,
+                "sort_field": null,
+                "accountability": "all",
+                "color": null,
+                "item_duplication_fields": null,
+                "sort": 2,
+                "group": "CRM",
+                "collapse": "open",
+                "preview_url": null,
+                "versioning": false
+            },
+            "schema": {}
+        },
+        {
+            "collection": "author",
+            "meta": {
+                "collection": "author",
+                "icon": "person",
+                "note": null,
+                "display_template": null,
+                "hidden": false,
+                "singleton": false,
+                "translations": [
+                    {
+                        "language": "sk-SK",
+                        "translation": "Autori",
+                        "singular": "autor",
+                        "plural": "autori"
+                    }
+                ],
+                "archive_field": null,
+                "archive_app_filter": true,
+                "archive_value": null,
+                "unarchive_value": null,
+                "sort_field": null,
+                "accountability": "all",
+                "color": null,
+                "item_duplication_fields": null,
+                "sort": 3,
+                "group": "Articles",
+                "collapse": "open",
+                "preview_url": null,
+                "versioning": false
+            },
+            "schema": {}
+        },
+        {
+            "collection": "article",
+            "meta": {
+                "collection": "article",
+                "icon": "article",
+                "note": null,
+                "display_template": null,
+                "hidden": false,
+                "singleton": false,
+                "translations": [
+                    {
+                        "language": "sk-SK",
+                        "translation": "Články",
+                        "singular": "článok",
+                        "plural": "články"
+                    }
+                ],
+                "archive_field": "status",
+                "archive_app_filter": true,
+                "archive_value": "archived",
+                "unarchive_value": "draft",
+                "sort_field": "sort",
+                "accountability": "all",
+                "color": null,
+                "item_duplication_fields": null,
+                "sort": 4,
+                "group": "Articles",
+                "collapse": "open",
+                "preview_url": null,
+                "versioning": false
+            },
+            "schema": {}
+        },
+        {
+            "collection": "categories",
+            "meta": {
+                "collection": "categories",
+                "icon": "category",
+                "note": null,
+                "display_template": null,
+                "hidden": false,
+                "singleton": false,
+                "translations": [
+                    {
+                        "language": "sk-SK",
+                        "translation": "Kategórie",
+                        "singular": "kategória",
+                        "plural": "kategórie"
+                    }
+                ],
+                "archive_field": "status",
+                "archive_app_filter": true,
+                "archive_value": "archived",
+                "unarchive_value": "draft",
+                "sort_field": null,
+                "accountability": "all",
+                "color": null,
+                "item_duplication_fields": null,
+                "sort": 5,
+                "group": "Articles",
+                "collapse": "open",
+                "preview_url": null,
+                "versioning": false
+            },
+            "schema": {}
+        }
+    ],
+    "fields": [
+        {
+            "collection": "article_categories",
+            "field": "id",
+            "type": "integer",
+            "schema": {
+                "name": "id",
+                "table": "article_categories",
+                "data_type": "integer",
+                "default_value": null,
+                "max_length": null,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": false,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": true,
+                "has_auto_increment": true,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "article_categories",
+                "field": "id",
+                "special": null,
+                "interface": null,
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": true,
+                "sort": 1,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article_categories",
+            "field": "article_id",
+            "type": "integer",
+            "schema": {
+                "name": "article_id",
+                "table": "article_categories",
+                "data_type": "integer",
+                "default_value": null,
+                "max_length": null,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": "id",
+                "foreign_key_table": "article"
+            },
+            "meta": {
+                "collection": "article_categories",
+                "field": "article_id",
+                "special": null,
+                "interface": null,
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": true,
+                "sort": 2,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article_categories",
+            "field": "categories_id",
+            "type": "integer",
+            "schema": {
+                "name": "categories_id",
+                "table": "article_categories",
+                "data_type": "integer",
+                "default_value": null,
+                "max_length": null,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": "id",
+                "foreign_key_table": "categories"
+            },
+            "meta": {
+                "collection": "article_categories",
+                "field": "categories_id",
+                "special": null,
+                "interface": null,
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": true,
+                "sort": 3,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "newsletter",
+            "field": "id",
+            "type": "integer",
+            "schema": {
+                "name": "id",
+                "table": "newsletter",
+                "data_type": "integer",
+                "default_value": null,
+                "max_length": null,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": false,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": true,
+                "has_auto_increment": true,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "newsletter",
+                "field": "id",
+                "special": null,
+                "interface": "input",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": true,
+                "hidden": true,
+                "sort": 1,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "newsletter",
+            "field": "status",
+            "type": "string",
+            "schema": {
+                "name": "status",
+                "table": "newsletter",
+                "data_type": "varchar",
+                "default_value": "active",
+                "max_length": 255,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": false,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "newsletter",
+                "field": "status",
+                "special": null,
+                "interface": "select-dropdown",
+                "options": {
+                    "choices": [
+                        {
+                            "color": "#2ECDA7",
+                            "text": "Active",
+                            "value": "active"
+                        },
+                        {
+                            "color": "#FF0000",
+                            "text": "Unsubscribed",
+                            "value": "inactive"
+                        }
+                    ]
+                },
+                "display": "labels",
+                "display_options": {
+                    "choices": [
+                        {
+                            "background": "#37F312",
+                            "text": "Subscribed",
+                            "value": "active"
+                        },
+                        {
+                            "background": "#E35169",
+                            "text": "Unsubscribed",
+                            "value": "inactive"
+                        }
+                    ],
+                    "showAsDot": true
+                },
+                "readonly": false,
+                "hidden": false,
+                "sort": 2,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": true,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "newsletter",
+            "field": "date_created",
+            "type": "timestamp",
+            "schema": {
+                "name": "date_created",
+                "table": "newsletter",
+                "data_type": "datetime",
+                "default_value": null,
+                "max_length": null,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "newsletter",
+                "field": "date_created",
+                "special": [
+                    "date-created",
+                    "cast-timestamp"
+                ],
+                "interface": "datetime",
+                "options": null,
+                "display": "datetime",
+                "display_options": {
+                    "relative": true
+                },
+                "readonly": true,
+                "hidden": true,
+                "sort": 3,
+                "width": "half",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "newsletter",
+            "field": "email",
+            "type": "string",
+            "schema": {
+                "name": "email",
+                "table": "newsletter",
+                "data_type": "varchar",
+                "default_value": null,
+                "max_length": 255,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": true,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "newsletter",
+                "field": "email",
+                "special": null,
+                "interface": "input",
+                "options": {
+                    "iconLeft": "alternate_email"
+                },
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 4,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": true,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "newsletter",
+            "field": "name",
+            "type": "string",
+            "schema": {
+                "name": "name",
+                "table": "newsletter",
+                "data_type": "varchar",
+                "default_value": null,
+                "max_length": 255,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "newsletter",
+                "field": "name",
+                "special": null,
+                "interface": "input",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 5,
+                "width": "full",
+                "translations": [
+                    {
+                        "language": "sk-SK",
+                        "translation": "Meno"
+                    }
+                ],
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "author_translations",
+            "field": "id",
+            "type": "integer",
+            "schema": {
+                "name": "id",
+                "table": "author_translations",
+                "data_type": "integer",
+                "default_value": null,
+                "max_length": null,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": false,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": true,
+                "has_auto_increment": true,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "author_translations",
+                "field": "id",
+                "special": null,
+                "interface": null,
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": true,
+                "sort": 1,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "author_translations",
+            "field": "author_slug",
+            "type": "string",
+            "schema": {
+                "name": "author_slug",
+                "table": "author_translations",
+                "data_type": "varchar",
+                "default_value": null,
+                "max_length": 255,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": "slug",
+                "foreign_key_table": "author"
+            },
+            "meta": {
+                "collection": "author_translations",
+                "field": "author_slug",
+                "special": null,
+                "interface": null,
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": true,
+                "sort": 2,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "author_translations",
+            "field": "article_languages_code",
+            "type": "string",
+            "schema": {
+                "name": "article_languages_code",
+                "table": "author_translations",
+                "data_type": "varchar",
+                "default_value": null,
+                "max_length": 255,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "author_translations",
+                "field": "article_languages_code",
+                "special": null,
+                "interface": null,
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": true,
+                "sort": 3,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "author_translations",
+            "field": "description_text",
+            "type": "text",
+            "schema": {
+                "name": "description_text",
+                "table": "author_translations",
+                "data_type": "text",
+                "default_value": null,
+                "max_length": null,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "author_translations",
+                "field": "description_text",
+                "special": null,
+                "interface": "input-multiline",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 4,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": true,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "form",
+            "field": "id",
+            "type": "integer",
+            "schema": {
+                "name": "id",
+                "table": "form",
+                "data_type": "integer",
+                "default_value": null,
+                "max_length": null,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": false,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": true,
+                "has_auto_increment": true,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "form",
+                "field": "id",
+                "special": null,
+                "interface": "input",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": true,
+                "hidden": true,
+                "sort": 1,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "form",
+            "field": "date_created",
+            "type": "timestamp",
+            "schema": {
+                "name": "date_created",
+                "table": "form",
+                "data_type": "datetime",
+                "default_value": null,
+                "max_length": null,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "form",
+                "field": "date_created",
+                "special": [
+                    "date-created",
+                    "cast-timestamp"
+                ],
+                "interface": "datetime",
+                "options": null,
+                "display": "datetime",
+                "display_options": {
+                    "relative": true
+                },
+                "readonly": true,
+                "hidden": true,
+                "sort": 2,
+                "width": "half",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "form",
+            "field": "name",
+            "type": "string",
+            "schema": {
+                "name": "name",
+                "table": "form",
+                "data_type": "varchar",
+                "default_value": null,
+                "max_length": 255,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "form",
+                "field": "name",
+                "special": null,
+                "interface": "input",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 3,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "form",
+            "field": "email",
+            "type": "string",
+            "schema": {
+                "name": "email",
+                "table": "form",
+                "data_type": "varchar",
+                "default_value": null,
+                "max_length": 255,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "form",
+                "field": "email",
+                "special": null,
+                "interface": "input",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 4,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "form",
+            "field": "reason",
+            "type": "string",
+            "schema": {
+                "name": "reason",
+                "table": "form",
+                "data_type": "varchar",
+                "default_value": null,
+                "max_length": 255,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "form",
+                "field": "reason",
+                "special": null,
+                "interface": "input",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 5,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "form",
+            "field": "message",
+            "type": "text",
+            "schema": {
+                "name": "message",
+                "table": "form",
+                "data_type": "text",
+                "default_value": null,
+                "max_length": null,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "form",
+                "field": "message",
+                "special": null,
+                "interface": "input-multiline",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 6,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "form",
+            "field": "status",
+            "type": "string",
+            "schema": {
+                "name": "status",
+                "table": "form",
+                "data_type": "varchar",
+                "default_value": "received",
+                "max_length": 255,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "form",
+                "field": "status",
+                "special": null,
+                "interface": "select-dropdown",
+                "options": {
+                    "choices": [
+                        {
+                            "text": "Prijaté",
+                            "value": "received",
+                            "icon": "call_received",
+                            "color": "#FFC23B"
+                        },
+                        {
+                            "text": "Odpovedané",
+                            "value": "replied",
+                            "icon": "arrow_outward",
+                            "color": "#2ECDA7"
+                        },
+                        {
+                            "text": "Spam",
+                            "value": "spam",
+                            "icon": "stop_circle",
+                            "color": "#E35169"
+                        }
+                    ]
+                },
+                "display": "labels",
+                "display_options": {
+                    "choices": [
+                        {
+                            "text": "Prijaté",
+                            "value": "received",
+                            "icon": "call_received",
+                            "color": "#FFA439"
+                        },
+                        {
+                            "text": "Odpovedané",
+                            "value": "replied",
+                            "icon": "arrow_outward",
+                            "color": "#2ECDA7"
+                        },
+                        {
+                            "text": "Spam",
+                            "value": "spam",
+                            "icon": "stop_circle",
+                            "color": "#E35169"
+                        }
+                    ]
+                },
+                "readonly": false,
+                "hidden": false,
+                "sort": 7,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "author",
+            "field": "name",
+            "type": "string",
+            "schema": {
+                "name": "name",
+                "table": "author",
+                "data_type": "varchar",
+                "default_value": null,
+                "max_length": 255,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "author",
+                "field": "name",
+                "special": null,
+                "interface": "input",
+                "options": {
+                    "iconLeft": "person",
+                    "placeholder": "Name"
+                },
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 1,
+                "width": "full",
+                "translations": [
+                    {
+                        "language": "sk-SK",
+                        "translation": "Meno"
+                    }
+                ],
+                "note": null,
+                "conditions": null,
+                "required": true,
+                "group": "meta",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "author",
+            "field": "avatar",
+            "type": "uuid",
+            "schema": {
+                "name": "avatar",
+                "table": "author",
+                "data_type": "char",
+                "default_value": null,
+                "max_length": 36,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": "id",
+                "foreign_key_table": "directus_files"
+            },
+            "meta": {
+                "collection": "author",
+                "field": "avatar",
+                "special": [
+                    "file"
+                ],
+                "interface": "file-image",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 1,
+                "width": "full",
+                "translations": [
+                    {
+                        "language": "sk-SK",
+                        "translation": "Avatar"
+                    }
+                ],
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": "content",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "author",
+            "field": "web",
+            "type": "string",
+            "schema": {
+                "name": "web",
+                "table": "author",
+                "data_type": "varchar",
+                "default_value": null,
+                "max_length": 255,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "author",
+                "field": "web",
+                "special": null,
+                "interface": "input",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 1,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": "social",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "author",
+            "field": "tabs",
+            "type": "alias",
+            "schema": null,
+            "meta": {
+                "collection": "author",
+                "field": "tabs",
+                "special": [
+                    "alias",
+                    "no-data",
+                    "group"
+                ],
+                "interface": "group-tabs",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 1,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "author",
+            "field": "meta",
+            "type": "alias",
+            "schema": null,
+            "meta": {
+                "collection": "author",
+                "field": "meta",
+                "special": [
+                    "alias",
+                    "no-data",
+                    "group"
+                ],
+                "interface": "group-raw",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 1,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": "tabs",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "author",
+            "field": "slug",
+            "type": "string",
+            "schema": {
+                "name": "slug",
+                "table": "author",
+                "data_type": "varchar",
+                "default_value": null,
+                "max_length": 255,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": false,
+                "is_unique": true,
+                "is_indexed": false,
+                "is_primary_key": true,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "author",
+                "field": "slug",
+                "special": null,
+                "interface": "input",
+                "options": {
+                    "slug": true
+                },
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 2,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": true,
+                "group": "meta",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "author",
+            "field": "description",
+            "type": "text",
+            "schema": {
+                "name": "description",
+                "table": "author",
+                "data_type": "text",
+                "default_value": null,
+                "max_length": null,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "author",
+                "field": "description",
+                "special": null,
+                "interface": "input-multiline",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 2,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": "content",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "author",
+            "field": "content",
+            "type": "alias",
+            "schema": null,
+            "meta": {
+                "collection": "author",
+                "field": "content",
+                "special": [
+                    "alias",
+                    "no-data",
+                    "group"
+                ],
+                "interface": "group-raw",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 2,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": "tabs",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "author",
+            "field": "social",
+            "type": "alias",
+            "schema": null,
+            "meta": {
+                "collection": "author",
+                "field": "social",
+                "special": [
+                    "alias",
+                    "no-data",
+                    "group"
+                ],
+                "interface": "group-raw",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 3,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": "tabs",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "id",
+            "type": "integer",
+            "schema": {
+                "name": "id",
+                "table": "article",
+                "data_type": "integer",
+                "default_value": null,
+                "max_length": null,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": false,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": true,
+                "has_auto_increment": true,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "article",
+                "field": "id",
+                "special": null,
+                "interface": "input",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": true,
+                "hidden": true,
+                "sort": 1,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "seo",
+            "type": "json",
+            "schema": {
+                "name": "seo",
+                "table": "article",
+                "data_type": "json",
+                "default_value": null,
+                "max_length": null,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "article",
+                "field": "seo",
+                "special": [
+                    "cast-json"
+                ],
+                "interface": "seo-interface",
+                "options": {
+                    "titleTemplate": "{{title}} | Webenta",
+                    "showOgImage": true,
+                    "showFocusKeyphrase": true,
+                    "slugField": "slug",
+                    "descriptionTemplate": "{{description}}",
+                    "contentFields": [
+                        "content"
+                    ]
+                },
+                "display": "seo-display",
+                "display_options": {
+                    "showSearchPreview": true
+                },
+                "readonly": false,
+                "hidden": false,
+                "sort": 1,
+                "width": "full",
+                "translations": [
+                    {
+                        "language": "sk-SK",
+                        "translation": "Optimalizácia v prehliadači"
+                    }
+                ],
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": "tab_seo",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "cover_image",
+            "type": "uuid",
+            "schema": {
+                "name": "cover_image",
+                "table": "article",
+                "data_type": "char",
+                "default_value": null,
+                "max_length": 36,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": "id",
+                "foreign_key_table": "directus_files"
+            },
+            "meta": {
+                "collection": "article",
+                "field": "cover_image",
+                "special": [
+                    "file"
+                ],
+                "interface": "file-image",
+                "options": {
+                    "folder": "ba3e517e-fe76-4d4d-afd1-de21f97e566b"
+                },
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 1,
+                "width": "full",
+                "translations": [
+                    {
+                        "language": "sk-SK",
+                        "translation": "Obrázok blogu"
+                    }
+                ],
+                "note": null,
+                "conditions": null,
+                "required": true,
+                "group": "tab_content",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "tab_meta",
+            "type": "alias",
+            "schema": null,
+            "meta": {
+                "collection": "article",
+                "field": "tab_meta",
+                "special": [
+                    "alias",
+                    "no-data",
+                    "group"
+                ],
+                "interface": "group-raw",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 1,
+                "width": "full",
+                "translations": [
+                    {
+                        "language": "en-US",
+                        "translation": "Meta"
+                    }
+                ],
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": "tabs",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "categories",
+            "type": "alias",
+            "schema": null,
+            "meta": {
+                "collection": "article",
+                "field": "categories",
+                "special": [
+                    "m2m"
+                ],
+                "interface": "list-m2m",
+                "options": {
+                    "template": "{{categories_id.name}}"
+                },
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 1,
+                "width": "full",
+                "translations": [
+                    {
+                        "language": "sk-SK",
+                        "translation": "Kategórie"
+                    }
+                ],
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": "tab_meta",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "sort",
+            "type": "integer",
+            "schema": {
+                "name": "sort",
+                "table": "article",
+                "data_type": "integer",
+                "default_value": null,
+                "max_length": null,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "article",
+                "field": "sort",
+                "special": null,
+                "interface": "input",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": true,
+                "sort": 2,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "title",
+            "type": "string",
+            "schema": {
+                "name": "title",
+                "table": "article",
+                "data_type": "varchar",
+                "default_value": null,
+                "max_length": 255,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "article",
+                "field": "title",
+                "special": null,
+                "interface": "input",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 2,
+                "width": "half",
+                "translations": [
+                    {
+                        "language": "sk-SK",
+                        "translation": "Názov"
+                    }
+                ],
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": "tab_meta",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "content",
+            "type": "text",
+            "schema": {
+                "name": "content",
+                "table": "article",
+                "data_type": "text",
+                "default_value": null,
+                "max_length": null,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "article",
+                "field": "content",
+                "special": null,
+                "interface": "input-rich-text-md",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 2,
+                "width": "full",
+                "translations": [
+                    {
+                        "language": "sk-SK",
+                        "translation": "Článok"
+                    }
+                ],
+                "note": null,
+                "conditions": null,
+                "required": true,
+                "group": "tab_content",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "tab_seo",
+            "type": "alias",
+            "schema": null,
+            "meta": {
+                "collection": "article",
+                "field": "tab_seo",
+                "special": [
+                    "alias",
+                    "no-data",
+                    "group"
+                ],
+                "interface": "group-raw",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 2,
+                "width": "full",
+                "translations": [
+                    {
+                        "language": "en-US",
+                        "translation": "SEO"
+                    }
+                ],
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": "tabs",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "user_created",
+            "type": "string",
+            "schema": {
+                "name": "user_created",
+                "table": "article",
+                "data_type": "varchar",
+                "default_value": null,
+                "max_length": 36,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": "id",
+                "foreign_key_table": "directus_users"
+            },
+            "meta": {
+                "collection": "article",
+                "field": "user_created",
+                "special": [
+                    "user-created"
+                ],
+                "interface": "select-dropdown-m2o",
+                "options": {
+                    "template": "{{avatar}} {{first_name}} {{last_name}}"
+                },
+                "display": "user",
+                "display_options": null,
+                "readonly": true,
+                "hidden": true,
+                "sort": 3,
+                "width": "half",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "slug",
+            "type": "string",
+            "schema": {
+                "name": "slug",
+                "table": "article",
+                "data_type": "varchar",
+                "default_value": null,
+                "max_length": 255,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "article",
+                "field": "slug",
+                "special": null,
+                "interface": "extension-wpslug",
+                "options": {
+                    "template": "{{title}}",
+                    "iconLeft": "fact_check"
+                },
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 3,
+                "width": "half",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": "tab_meta",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "tab_content",
+            "type": "alias",
+            "schema": null,
+            "meta": {
+                "collection": "article",
+                "field": "tab_content",
+                "special": [
+                    "alias",
+                    "no-data",
+                    "group"
+                ],
+                "interface": "group-raw",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 3,
+                "width": "full",
+                "translations": [
+                    {
+                        "language": "en-US",
+                        "translation": "Content"
+                    }
+                ],
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": "tabs",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "date_created",
+            "type": "timestamp",
+            "schema": {
+                "name": "date_created",
+                "table": "article",
+                "data_type": "datetime",
+                "default_value": null,
+                "max_length": null,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "article",
+                "field": "date_created",
+                "special": [
+                    "date-created",
+                    "cast-timestamp"
+                ],
+                "interface": "datetime",
+                "options": null,
+                "display": "datetime",
+                "display_options": {
+                    "relative": true
+                },
+                "readonly": true,
+                "hidden": true,
+                "sort": 4,
+                "width": "half",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "author",
+            "type": "string",
+            "schema": {
+                "name": "author",
+                "table": "article",
+                "data_type": "varchar",
+                "default_value": null,
+                "max_length": 255,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": "slug",
+                "foreign_key_table": "author"
+            },
+            "meta": {
+                "collection": "article",
+                "field": "author",
+                "special": [
+                    "m2o"
+                ],
+                "interface": "select-dropdown-m2o",
+                "options": {
+                    "template": "{{name}}"
+                },
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 4,
+                "width": "half",
+                "translations": [
+                    {
+                        "language": "sk-SK",
+                        "translation": "Autor"
+                    }
+                ],
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": "tab_meta",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "user_updated",
+            "type": "string",
+            "schema": {
+                "name": "user_updated",
+                "table": "article",
+                "data_type": "varchar",
+                "default_value": null,
+                "max_length": 36,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": "id",
+                "foreign_key_table": "directus_users"
+            },
+            "meta": {
+                "collection": "article",
+                "field": "user_updated",
+                "special": [
+                    "user-updated"
+                ],
+                "interface": "select-dropdown-m2o",
+                "options": {
+                    "template": "{{avatar}} {{first_name}} {{last_name}}"
+                },
+                "display": "user",
+                "display_options": null,
+                "readonly": true,
+                "hidden": true,
+                "sort": 5,
+                "width": "half",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "thumbnail_image",
+            "type": "uuid",
+            "schema": {
+                "name": "thumbnail_image",
+                "table": "article",
+                "data_type": "char",
+                "default_value": null,
+                "max_length": 36,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": "id",
+                "foreign_key_table": "directus_files"
+            },
+            "meta": {
+                "collection": "article",
+                "field": "thumbnail_image",
+                "special": [
+                    "file"
+                ],
+                "interface": "file-image",
+                "options": {
+                    "folder": "ba3e517e-fe76-4d4d-afd1-de21f97e566b"
+                },
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 5,
+                "width": "half",
+                "translations": [
+                    {
+                        "language": "sk-SK",
+                        "translation": "Náhladový obrázok"
+                    }
+                ],
+                "note": null,
+                "conditions": null,
+                "required": true,
+                "group": "tab_meta",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "date_updated",
+            "type": "timestamp",
+            "schema": {
+                "name": "date_updated",
+                "table": "article",
+                "data_type": "datetime",
+                "default_value": null,
+                "max_length": null,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "article",
+                "field": "date_updated",
+                "special": [
+                    "date-updated",
+                    "cast-timestamp"
+                ],
+                "interface": "datetime",
+                "options": null,
+                "display": "datetime",
+                "display_options": {
+                    "relative": true
+                },
+                "readonly": true,
+                "hidden": true,
+                "sort": 6,
+                "width": "half",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "divider-mngw2t",
+            "type": "alias",
+            "schema": null,
+            "meta": {
+                "collection": "article",
+                "field": "divider-mngw2t",
+                "special": [
+                    "alias",
+                    "no-data"
+                ],
+                "interface": "presentation-divider",
+                "options": {
+                    "icon": "calendar_month"
+                },
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 6,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": "tab_meta",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "published_at",
+            "type": "timestamp",
+            "schema": {
+                "name": "published_at",
+                "table": "article",
+                "data_type": "datetime",
+                "default_value": null,
+                "max_length": null,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "article",
+                "field": "published_at",
+                "special": [
+                    "cast-timestamp"
+                ],
+                "interface": "datetime",
+                "options": {
+                    "relative": true
+                },
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 7,
+                "width": "half",
+                "translations": [
+                    {
+                        "language": "sk-SK",
+                        "translation": "Dátum zverejnenia"
+                    }
+                ],
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": "tab_meta",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "header-ukmdxs",
+            "type": "alias",
+            "schema": null,
+            "meta": {
+                "collection": "article",
+                "field": "header-ukmdxs",
+                "special": [
+                    "alias",
+                    "no-data"
+                ],
+                "interface": "header",
+                "options": {
+                    "title": "{{title}}",
+                    "subtitle": "{{status}} • Published At: {{published_at}}",
+                    "links": [
+                        {
+                            "label": "Visit on Website",
+                            "icon": "arrow_outward",
+                            "type": "primary",
+                            "actionType": "url",
+                            "url": "https://abib.sk/en/articles/{{slug}}"
+                        }
+                    ]
+                },
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 7,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "status",
+            "type": "string",
+            "schema": {
+                "name": "status",
+                "table": "article",
+                "data_type": "varchar",
+                "default_value": "draft",
+                "max_length": 255,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": false,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "article",
+                "field": "status",
+                "special": null,
+                "interface": "select-dropdown",
+                "options": {
+                    "choices": [
+                        {
+                            "text": "Zverejnené",
+                            "value": "published",
+                            "color": "var(--theme--primary)"
+                        },
+                        {
+                            "text": "Koncept",
+                            "value": "draft",
+                            "color": "var(--theme--foreground)"
+                        },
+                        {
+                            "text": "Archivované",
+                            "value": "archived",
+                            "color": "var(--theme--warning)"
+                        }
+                    ]
+                },
+                "display": "labels",
+                "display_options": {
+                    "choices": [
+                        {
+                            "text": "Koncept",
+                            "value": "draft",
+                            "color": "#A2B5CD",
+                            "foreground": null,
+                            "background": null,
+                            "icon": "draft_orders"
+                        },
+                        {
+                            "text": "Archivované",
+                            "value": "archived",
+                            "color": "var(--theme--warning)",
+                            "foreground": "var(--theme--warning)",
+                            "background": "var(--theme--warning-background)",
+                            "icon": "archive"
+                        },
+                        {
+                            "text": "Zverejnené",
+                            "value": "published",
+                            "color": "#2ECDA7",
+                            "foreground": null,
+                            "background": null,
+                            "icon": "check_circle"
+                        }
+                    ]
+                },
+                "readonly": false,
+                "hidden": false,
+                "sort": 8,
+                "width": "half",
+                "translations": [
+                    {
+                        "language": "sk-SK",
+                        "translation": "Status zverejnenia"
+                    }
+                ],
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": "tab_meta",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "tabs",
+            "type": "alias",
+            "schema": null,
+            "meta": {
+                "collection": "article",
+                "field": "tabs",
+                "special": [
+                    "alias",
+                    "no-data",
+                    "group"
+                ],
+                "interface": "group-tabs",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 8,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "divider-yn4oyh",
+            "type": "alias",
+            "schema": null,
+            "meta": {
+                "collection": "article",
+                "field": "divider-yn4oyh",
+                "special": [
+                    "alias",
+                    "no-data"
+                ],
+                "interface": "presentation-divider",
+                "options": {
+                    "icon": "format_color_text"
+                },
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 9,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": "tab_meta",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "article",
+            "field": "description",
+            "type": "text",
+            "schema": {
+                "name": "description",
+                "table": "article",
+                "data_type": "text",
+                "default_value": null,
+                "max_length": null,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            },
+            "meta": {
+                "collection": "article",
+                "field": "description",
+                "special": null,
+                "interface": "input-multiline",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 10,
+                "width": "full",
+                "translations": [
+                    {
+                        "language": "sk-SK",
+                        "translation": "Popis"
+                    }
+                ],
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": "tab_meta",
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            }
+        },
+        {
+            "collection": "categories",
+            "field": "id",
+            "type": "integer",
+            "meta": {
+                "collection": "categories",
+                "field": "id",
+                "special": null,
+                "interface": "input",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": true,
+                "hidden": true,
+                "sort": 1,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            },
+            "schema": {
+                "name": "id",
+                "table": "categories",
+                "data_type": "integer",
+                "default_value": null,
+                "max_length": null,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": false,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": true,
+                "has_auto_increment": true,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            }
+        },
+        {
+            "collection": "categories",
+            "field": "status",
+            "type": "string",
+            "meta": {
+                "collection": "categories",
+                "field": "status",
+                "special": null,
+                "interface": "select-dropdown",
+                "options": {
+                    "choices": [
+                        {
+                            "text": "Zverejnené",
+                            "value": "published",
+                            "color": "var(--theme--primary)"
+                        },
+                        {
+                            "text": "Koncept",
+                            "value": "draft",
+                            "color": "var(--theme--foreground)"
+                        },
+                        {
+                            "text": "Archivované",
+                            "value": "archived",
+                            "color": "var(--theme--warning)"
+                        }
+                    ]
+                },
+                "display": "labels",
+                "display_options": {
+                    "showAsDot": true,
+                    "choices": [
+                        {
+                            "text": "Zverejnené",
+                            "value": "published",
+                            "color": "var(--theme--primary)",
+                            "foreground": "var(--theme--primary)",
+                            "background": "var(--theme--primary-background)"
+                        },
+                        {
+                            "text": "Koncept",
+                            "value": "draft",
+                            "color": "var(--theme--foreground)",
+                            "foreground": "var(--theme--foreground)",
+                            "background": "var(--theme--background-normal)"
+                        },
+                        {
+                            "text": "Archivované",
+                            "value": "archived",
+                            "color": "var(--theme--warning)",
+                            "foreground": "var(--theme--warning)",
+                            "background": "var(--theme--warning-background)"
+                        }
+                    ]
+                },
+                "readonly": false,
+                "hidden": false,
+                "sort": 2,
+                "width": "full",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            },
+            "schema": {
+                "name": "status",
+                "table": "categories",
+                "data_type": "varchar",
+                "default_value": "draft",
+                "max_length": 255,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": false,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            }
+        },
+        {
+            "collection": "categories",
+            "field": "name",
+            "type": "string",
+            "meta": {
+                "collection": "categories",
+                "field": "name",
+                "special": null,
+                "interface": "input",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 3,
+                "width": "half",
+                "translations": [
+                    {
+                        "language": "sk-SK",
+                        "translation": "Meno"
+                    }
+                ],
+                "note": null,
+                "conditions": null,
+                "required": true,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            },
+            "schema": {
+                "name": "name",
+                "table": "categories",
+                "data_type": "varchar",
+                "default_value": null,
+                "max_length": 255,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            }
+        },
+        {
+            "collection": "categories",
+            "field": "slug",
+            "type": "string",
+            "meta": {
+                "collection": "categories",
+                "field": "slug",
+                "special": null,
+                "interface": "extension-wpslug",
+                "options": {
+                    "template": "{{name}}"
+                },
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 4,
+                "width": "half",
+                "translations": null,
+                "note": null,
+                "conditions": null,
+                "required": true,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            },
+            "schema": {
+                "name": "slug",
+                "table": "categories",
+                "data_type": "varchar",
+                "default_value": null,
+                "max_length": 255,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            }
+        },
+        {
+            "collection": "categories",
+            "field": "description",
+            "type": "text",
+            "meta": {
+                "collection": "categories",
+                "field": "description",
+                "special": null,
+                "interface": "input-multiline",
+                "options": null,
+                "display": null,
+                "display_options": null,
+                "readonly": false,
+                "hidden": false,
+                "sort": 5,
+                "width": "full",
+                "translations": [
+                    {
+                        "language": "sk-SK",
+                        "translation": "Popis"
+                    }
+                ],
+                "note": null,
+                "conditions": null,
+                "required": false,
+                "group": null,
+                "validation": null,
+                "validation_message": null,
+                "searchable": true
+            },
+            "schema": {
+                "name": "description",
+                "table": "categories",
+                "data_type": "text",
+                "default_value": null,
+                "max_length": null,
+                "numeric_precision": null,
+                "numeric_scale": null,
+                "is_generated": false,
+                "generation_expression": null,
+                "is_nullable": true,
+                "is_unique": false,
+                "is_indexed": false,
+                "is_primary_key": false,
+                "has_auto_increment": false,
+                "foreign_key_column": null,
+                "foreign_key_table": null
+            }
+        }
+    ],
+    "relations": [
+        {
+            "collection": "article_categories",
+            "field": "categories_id",
+            "related_collection": "categories",
+            "schema": {
+                "table": "article_categories",
+                "column": "categories_id",
+                "foreign_key_table": "categories",
+                "foreign_key_column": "id",
+                "on_update": "NO ACTION",
+                "on_delete": "SET NULL",
+                "constraint_name": null
+            },
+            "meta": {
+                "many_collection": "article_categories",
+                "many_field": "categories_id",
+                "one_collection": "categories",
+                "one_field": null,
+                "one_collection_field": null,
+                "one_allowed_collections": null,
+                "junction_field": "article_id",
+                "sort_field": null,
+                "one_deselect_action": "nullify"
+            }
+        },
+        {
+            "collection": "article_categories",
+            "field": "article_id",
+            "related_collection": "article",
+            "schema": {
+                "table": "article_categories",
+                "column": "article_id",
+                "foreign_key_table": "article",
+                "foreign_key_column": "id",
+                "on_update": "NO ACTION",
+                "on_delete": "SET NULL",
+                "constraint_name": null
+            },
+            "meta": {
+                "many_collection": "article_categories",
+                "many_field": "article_id",
+                "one_collection": "article",
+                "one_field": "categories",
+                "one_collection_field": null,
+                "one_allowed_collections": null,
+                "junction_field": "categories_id",
+                "sort_field": null,
+                "one_deselect_action": "nullify"
+            }
+        },
+        {
+            "collection": "author",
+            "field": "avatar",
+            "related_collection": "directus_files",
+            "schema": {
+                "table": "author",
+                "column": "avatar",
+                "foreign_key_table": "directus_files",
+                "foreign_key_column": "id",
+                "on_update": "NO ACTION",
+                "on_delete": "SET NULL",
+                "constraint_name": null
+            },
+            "meta": {
+                "many_collection": "author",
+                "many_field": "avatar",
+                "one_collection": "directus_files",
+                "one_field": null,
+                "one_collection_field": null,
+                "one_allowed_collections": null,
+                "junction_field": null,
+                "sort_field": null,
+                "one_deselect_action": "nullify"
+            }
+        },
+        {
+            "collection": "article",
+            "field": "user_created",
+            "related_collection": "directus_users",
+            "schema": {
+                "table": "article",
+                "column": "user_created",
+                "foreign_key_table": "directus_users",
+                "foreign_key_column": "id",
+                "on_update": "NO ACTION",
+                "on_delete": "NO ACTION",
+                "constraint_name": null
+            },
+            "meta": {
+                "many_collection": "article",
+                "many_field": "user_created",
+                "one_collection": "directus_users",
+                "one_field": null,
+                "one_collection_field": null,
+                "one_allowed_collections": null,
+                "junction_field": null,
+                "sort_field": null,
+                "one_deselect_action": "nullify"
+            }
+        },
+        {
+            "collection": "article",
+            "field": "user_updated",
+            "related_collection": "directus_users",
+            "schema": {
+                "table": "article",
+                "column": "user_updated",
+                "foreign_key_table": "directus_users",
+                "foreign_key_column": "id",
+                "on_update": "NO ACTION",
+                "on_delete": "NO ACTION",
+                "constraint_name": null
+            },
+            "meta": {
+                "many_collection": "article",
+                "many_field": "user_updated",
+                "one_collection": "directus_users",
+                "one_field": null,
+                "one_collection_field": null,
+                "one_allowed_collections": null,
+                "junction_field": null,
+                "sort_field": null,
+                "one_deselect_action": "nullify"
+            }
+        },
+        {
+            "collection": "article",
+            "field": "author",
+            "related_collection": "author",
+            "schema": {
+                "table": "article",
+                "column": "author",
+                "foreign_key_table": "author",
+                "foreign_key_column": "slug",
+                "on_update": "NO ACTION",
+                "on_delete": "SET NULL",
+                "constraint_name": null
+            },
+            "meta": {
+                "many_collection": "article",
+                "many_field": "author",
+                "one_collection": "author",
+                "one_field": null,
+                "one_collection_field": null,
+                "one_allowed_collections": null,
+                "junction_field": null,
+                "sort_field": null,
+                "one_deselect_action": "nullify"
+            }
+        },
+        {
+            "collection": "article",
+            "field": "cover_image",
+            "related_collection": "directus_files",
+            "schema": {
+                "table": "article",
+                "column": "cover_image",
+                "foreign_key_table": "directus_files",
+                "foreign_key_column": "id",
+                "on_update": "NO ACTION",
+                "on_delete": "SET NULL",
+                "constraint_name": null
+            },
+            "meta": {
+                "many_collection": "article",
+                "many_field": "cover_image",
+                "one_collection": "directus_files",
+                "one_field": null,
+                "one_collection_field": null,
+                "one_allowed_collections": null,
+                "junction_field": null,
+                "sort_field": null,
+                "one_deselect_action": "nullify"
+            }
+        },
+        {
+            "collection": "article",
+            "field": "thumbnail_image",
+            "related_collection": "directus_files",
+            "schema": {
+                "table": "article",
+                "column": "thumbnail_image",
+                "foreign_key_table": "directus_files",
+                "foreign_key_column": "id",
+                "on_update": "NO ACTION",
+                "on_delete": "SET NULL",
+                "constraint_name": null
+            },
+            "meta": {
+                "many_collection": "article",
+                "many_field": "thumbnail_image",
+                "one_collection": "directus_files",
+                "one_field": null,
+                "one_collection_field": null,
+                "one_allowed_collections": null,
+                "junction_field": null,
+                "sort_field": null,
+                "one_deselect_action": "nullify"
+            }
+        }
+    ]
+}
